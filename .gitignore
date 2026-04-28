@@ -1,0 +1,33 @@
+#Virtual Environments
+venv/
+.venv/
+env/
+
+#Python artifacts
+__pycache__/
+*.py[cod]
+*.$py.class
+*.egg-info/
+dist/
+build/
+
+#Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+#SQLite databases (генерируются кодом)
+*.sqlite
+*.sqlite3
+*.db
+
+#Secrets & local config
+.env
+*.env.local
+.env.*
+
+#OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
